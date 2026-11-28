@@ -35,7 +35,7 @@
             <h3 class="transfer-card-title">Exportar Dados do Sistema</h3>
         </div>
         <p class="transfer-card-desc">
-            Gera um arquivo comprimido <strong>.zip</strong> contendo o arquivo <code>fast_task_manager_export.json</code> com todas as tabelas do banco de dados (<code>users</code>, <code>projects</code>, <code>tasks</code>, <code>notes</code>, <code>status</code> e <code>imported_issues</code>).
+            Gera um arquivo comprimido <strong>.zip</strong> contendo o arquivo <code>fast_project_manager_export.json</code> com todas as tabelas do banco de dados (<code>users</code>, <code>projects</code>, <code>tasks</code>, <code>notes</code>, <code>status</code> e <code>imported_issues</code>).
         </p>
         <div class="transfer-actions-row">
             <a href="/data/export" class="btn-new transfer-action-link">
@@ -68,11 +68,11 @@
             <h3 class="transfer-card-title">Importar Dados da Web (GitHub Issues via URLlib)</h3>
         </div>
         <p class="transfer-card-desc">
-            Informe uma URL de um projeto do GitHub para transformar as issues em tarefas do Fast-Task-Manager.
+            Informe uma URL de um projeto do GitHub para transformar as issues em tarefas do Fast Project Manager.
         </p>
 
         <form action="/data/import-github" method="post" class="github-import-form">
-            <input type="text" name="repo_or_url" value="Vitor-Vercezi/Fast-Task-Manager" placeholder="Ex: tiangolo/fastapi ou https://github.com/Vitor-Vercezi/Fast-Task-Manager" required class="github-repo-input">
+            <input type="text" name="repo_or_url" value="Vitor-Vercezi/Fast-Project-Manager" placeholder="Ex: tiangolo/fastapi ou https://github.com/Vitor-Vercezi/Fast-Project-Manager" required class="github-repo-input">
             <button type="submit" class="btn-new transfer-action-btn">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <polyline points="7 10 12 15 17 10" />

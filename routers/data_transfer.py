@@ -153,7 +153,7 @@ def build_export_zip_bytes() -> bytes:
 
         buf = io.BytesIO()
         with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as zf:
-            zf.writestr("fast_task_manager_export.json", json_content.encode("utf-8"))
+            zf.writestr("fast_project_manager_export.json", json_content.encode("utf-8"))
 
         return buf.getvalue()
     finally:
@@ -171,14 +171,14 @@ async def export_data(request: Request):
         zip_bytes = build_export_zip_bytes()
         try:
             os.makedirs(EXPORTS_DIR, exist_ok=True)
-            export_path = os.path.join(EXPORTS_DIR, "fast_task_manager_export.zip")
+            export_path = os.path.join(EXPORTS_DIR, "fast_project_manager_export.zip")
             with open(export_path, "wb") as f:
                 f.write(zip_bytes)
         except OSError:
             pass
 
         headers = {
-            "Content-Disposition": "attachment; filename=fast_task_manager_export.zip"
+            "Content-Disposition": "attachment; filename=fast_project_manager_export.zip"
         }
         return Response(content=zip_bytes, media_type="application/zip", headers=headers)
     except Exception as e:
@@ -194,7 +194,7 @@ async def export_data_local(request: Request):
     try:
         zip_bytes = build_export_zip_bytes()
         os.makedirs(EXPORTS_DIR, exist_ok=True)
-        export_path = os.path.join(EXPORTS_DIR, "fast_task_manager_export.zip")
+        export_path = os.path.join(EXPORTS_DIR, "fast_project_manager_export.zip")
         with open(export_path, "wb") as f:
             f.write(zip_bytes)
         return RedirectResponse(url=f"/data?success=Dados exportados com sucesso em {export_path}", status_code=303)
@@ -214,7 +214,7 @@ async def import_github_issues(request: Request, repo_or_url: str = Form(...)):
         req = urllib.request.Request(
             api_url,
             headers={
-                "User-Agent": "FastTaskManager/1.0",
+                "User-Agent": "FastProjectManager/1.0",
                 "Accept": "application/vnd.github+json",
             }
         )

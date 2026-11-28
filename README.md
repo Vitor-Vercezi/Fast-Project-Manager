@@ -1,6 +1,6 @@
-# Fast Task Manager
+# Fast Project Manager
 
-O Fast Task Manager é uma ferramenta de produtividade pessoal desenvolvida para organização de projetos, tarefas e anotações. Com uma interface inspirada no design minimalista de ferramentas como o Notion e Trello, o foco é a funcionalidade e o acesso rápido a informações críticas.
+O Fast Project Manager é uma ferramenta de produtividade pessoal desenvolvida para organização de projetos, tarefas e anotações. Com uma interface inspirada no design minimalista de ferramentas como o Notion e Trello, o foco é a funcionalidade e o acesso rápido a informações críticas.
 O projeto foi construído utilizando uma arquitetura moderna e leve como uma aplicação Web completa.
 
 ## Screenshots
@@ -54,7 +54,7 @@ O servidor estará acessível no navegador em `http://127.0.0.1:8000`.
 # Estrutura do Projeto
 
 ```text
-Fast-Task-Manager/
+Fast-Project-Manager/
 |---- routers/
 |     |---- auth.py
 |     |---- data_transfer.py
