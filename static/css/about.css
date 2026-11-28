@@ -18,10 +18,6 @@
     gap: 12px;
 }
 
-.about-section-card--devs {
-    gap: 20px;
-}
-
 .about-section-header {
     display: flex;
     align-items: center;
@@ -71,102 +67,17 @@
     line-height: 1.6;
 }
 
-/* Grid e Cards dos Desenvolvedores */
-.dev-cards-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 16px;
-}
-
-.dev-card {
-    background: rgba(255, 255, 255, 0.02);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-.dev-card-top {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.dev-avatar {
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: 700;
-    font-size: 14px;
-}
-
-.dev-avatar--accent {
-    background: rgba(155, 143, 224, 0.15);
-    color: var(--accent);
-}
-
-.dev-avatar--warn {
-    background: rgba(255, 169, 77, 0.15);
-    color: var(--warn);
-}
-
-.dev-avatar--success {
-    background: rgba(105, 219, 124, 0.15);
-    color: var(--success);
-}
-
-.dev-name {
-    font-size: 14px;
-    font-weight: 600;
-    color: var(--text);
-}
-
-.dev-role {
-    font-size: 11px;
-    color: var(--muted);
-}
-
-.dev-card-details {
+.about-features-list {
+    margin: 0;
+    padding-left: 18px;
     display: flex;
     flex-direction: column;
     gap: 8px;
     font-size: 13px;
-    border-top: 1px solid var(--border);
-    padding-top: 12px;
-}
-
-.dev-field-label {
     color: var(--muted);
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
+    line-height: 1.6;
 }
 
-.dev-field-name {
+.about-features-list strong {
     color: var(--text);
-    font-weight: 600;
-    margin-top: 2px;
-}
-
-.dev-field-reg {
-    font-family: 'Space Mono', monospace;
-    font-size: 13px;
-    margin-top: 2px;
-}
-
-.dev-field-reg--accent {
-    color: var(--accent);
-}
-
-.dev-field-reg--warn {
-    color: var(--warn);
-}
-
-.dev-field-reg--success {
-    color: var(--success);
 }

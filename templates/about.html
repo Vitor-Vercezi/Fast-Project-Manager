@@ -9,7 +9,7 @@
     <div class="projects-header">
         <div class="header-info">
             <h2>Sobre o Projeto</h2>
-            <p>Informações institucionais, escopo técnico e identificação da equipe de desenvolvimento.</p>
+            <p>Propósito da aplicação, arquitetura e principais recursos de produtividade.</p>
         </div>
     </div>
 
@@ -22,10 +22,10 @@
                     <polyline points="2 12 12 17 22 12" />
                 </svg>
             </span>
-            <h3 class="about-section-title">Tema do Projeto</h3>
+            <h3 class="about-section-title">Propósito da Aplicação</h3>
         </div>
         <p class="about-theme-desc">
-            Sistema de Gestão de Tarefas e Produtividade Pessoal - Fast Task Manager
+            Sistema web leve para gestão pessoal de projetos, tarefas, prazos e anotações técnicas.
         </p>
     </div>
 
@@ -40,93 +40,26 @@
             <h3 class="about-section-title">Objetivo do Projeto</h3>
         </div>
         <p class="about-objective-desc">
-            O <strong>Fast Task Manager</strong> tem como objetivo prover uma solução moderna, ágil e focada em produtividade pessoal, abrangendo organização completa de projetos, tarefas com status operacionais e prazos de entrega, calendário integrado, anotações detalhadas vinculadas a tarefas, relatórios analíticos em tempo real, rotinas de backup e exportação comprimida (JSON + ZIP), além de sincronização e importação de dados externos da web diretamente via repositórios do GitHub.
+            O sistema tem como objetivo prover uma solução moderna, ágil e focada em organização pessoal, reunindo gestão completa de projetos, tarefas com status operacionais e prazos de entrega, calendário mensal integrado, anotações vinculadas às tarefas, relatórios analíticos em tempo real, backup em JSON + ZIP e importação de issues diretamente de repositórios do GitHub.
         </p>
     </div>
 
-    <div class="about-section-card about-section-card--devs">
+    <div class="about-section-card">
         <div class="about-section-header">
             <span class="about-icon-badge about-icon-badge--success">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-                    <circle cx="9" cy="7" r="4" />
-                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
                 </svg>
             </span>
-            <h3 class="about-section-title">Desenvolvedores do Projeto</h3>
+            <h3 class="about-section-title">Stack &amp; Arquitetura</h3>
         </div>
-
-        <div class="dev-cards-grid">
-            <div class="dev-card">
-                <div class="dev-card-top">
-                    <div class="dev-avatar dev-avatar--accent">
-                        01
-                    </div>
-                    <div>
-                        <h4 class="dev-name">Desenvolvedor 1</h4>
-                        <span class="dev-role">Membro da Equipe</span>
-                    </div>
-                </div>
-
-                <div class="dev-card-details">
-                    <div>
-                        <span class="dev-field-label">Nome Completo:</span>
-                        <div class="dev-field-name">{{ dev1_name }}</div>
-                    </div>
-                    <div>
-                        <span class="dev-field-label">RA:</span>
-                        <div class="dev-field-reg dev-field-reg--accent">{{ dev1_ra }}</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="dev-card">
-                <div class="dev-card-top">
-                    <div class="dev-avatar dev-avatar--warn">
-                        02
-                    </div>
-                    <div>
-                        <h4 class="dev-name">Desenvolvedor 2</h4>
-                        <span class="dev-role">Membro da Equipe</span>
-                    </div>
-                </div>
-
-                <div class="dev-card-details">
-                    <div>
-                        <span class="dev-field-label">Nome Completo:</span>
-                        <div class="dev-field-name">{{ dev2_name }}</div>
-                    </div>
-                    <div>
-                        <span class="dev-field-label">RA:</span>
-                        <div class="dev-field-reg dev-field-reg--warn">{{ dev2_ra }}</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="dev-card">
-                <div class="dev-card-top">
-                    <div class="dev-avatar dev-avatar--success">
-                        03
-                    </div>
-                    <div>
-                        <h4 class="dev-name">Desenvolvedor 3</h4>
-                        <span class="dev-role">Membro da Equipe</span>
-                    </div>
-                </div>
-
-                <div class="dev-card-details">
-                    <div>
-                        <span class="dev-field-label">Nome Completo:</span>
-                        <div class="dev-field-name">{{ dev3_name }}</div>
-                    </div>
-                    <div>
-                        <span class="dev-field-label">RA:</span>
-                        <div class="dev-field-reg dev-field-reg--success">{{ dev3_ra }}</div>
-                    </div>
-                </div>
-            </div>
-        </div>
+        <ul class="about-features-list">
+            <li><strong>Backend:</strong> Python com FastAPI, Uvicorn e sessões assinadas.</li>
+            <li><strong>Banco de Dados:</strong> SQLite com integridade referencial ativada via foreign keys.</li>
+            <li><strong>Interface:</strong> Templates Jinja2, CSS modular e JavaScript puro.</li>
+            <li><strong>Portabilidade:</strong> Exportação compactada em <code>.zip</code> e sincronização com Issues do GitHub.</li>
+        </ul>
     </div>
 </div>
 {% endblock %}

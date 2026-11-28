@@ -1,4 +1,5 @@
 import os
+import secrets
 from fastapi import FastAPI
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
@@ -8,8 +9,32 @@ import uvicorn
 from database import init_db
 from routers import auth, data_transfer, notes, projects, tasks, views
 
-os.chdir(os.path.dirname(os.path.abspath(__file__)))
-SESSION_KEY = "Fast_task_manager_development_test_key"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+os.chdir(BASE_DIR)
+
+
+def _load_session_secret() -> str:
+    """Resolve the session secret from env or .env, falling back to an ephemeral key."""
+    env_secret = os.environ.get("SESSION_SECRET")
+    if env_secret:
+        return env_secret
+
+    env_path = os.path.join(BASE_DIR, ".env")
+    if os.path.exists(env_path):
+        with open(env_path, "r", encoding="utf-8") as env_file:
+            for line in env_file:
+                stripped = line.strip()
+                if stripped and not stripped.startswith("#") and "=" in stripped:
+                    key, val = stripped.split("=", 1)
+                    if key.strip() == "SESSION_SECRET":
+                        cleaned = val.strip().strip('"').strip("'")
+                        if cleaned:
+                            return cleaned
+
+    return secrets.token_urlsafe(32)
+
+
+SESSION_KEY = _load_session_secret()
 
 app = FastAPI()
 

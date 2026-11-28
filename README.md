@@ -34,7 +34,13 @@ source venv/bin/activate    # Linux/macOS
 pip install -r requirements.txt
 ```
 
-## 3. Iniciando o servidor
+## 3. Variável de ambiente (opcional em desenvolvimento)
+```bash
+cp .env.example .env
+```
+Defina `SESSION_SECRET` no `.env` para manter sessões persistentes entre reinicializações (em produção, use uma chave aleatória longa).
+
+## 4. Iniciando o servidor
 ### Para rodar a aplicação:
 ```bash
 python main.py
